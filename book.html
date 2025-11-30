@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Dankis Tours and Travel | Book Now</title>
+</head>
+<body>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <nav class="menu">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul> 
+    <div class="logo">
+      <img src="logo.png" alt="Company Logo">
+    </div>
+  </nav>
+ <header>
+    <h1>Book Your Adventure</h1>
+    <p>Plan your next trip with Dankis Tours and Travels</p>
+  </header>
+
+  <div class="booking-container">
+    <form action="#" method="post">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="service">Select Service</label>
+      <select id="service" name="service" required>
+        <option value="">-- Choose a Service --</option>
+        <option value="game-parks">Game Parks Safari</option>
+        <option value="boat-cruise">Boat Cruise</option>
+        <option value="mountain-hiking">Mountain Hiking</option>
+        <option value="hotels">Hotels & Lodging</option>
+        <option value="activities">Other Tourism Activities</option>
+      </select>
+
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="people">Number of People</label>
+      <input type="number" id="people" name="people" min="1" required>
+
+      <label for="requests">Special Requests</label>
+      <textarea id="requests" name="requests"></textarea>
+
+      <button type="submit">Confirm Booking</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Dankis Tours and Travel. All rights reserved.</p>
+  </footer>
+</body>
+</html>
